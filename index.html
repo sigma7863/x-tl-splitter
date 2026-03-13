@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>X TL Splitter</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="app" data-settings="closed">
+      <header id="header">
+        <div id="bar">
+          <div class="title">X TL Splitter</div>
+          <button id="settings-toggle" type="button">Settings</button>
+        </div>
+        <div id="settings-panel" hidden>
+          <form id="settings-form">
+            <label>
+              Column 1 URL
+              <input type="text" name="url0" placeholder="https://x.com/home" />
+            </label>
+            <label>
+              Column 2 URL
+              <input type="text" name="url1" placeholder="https://x.com/home" />
+            </label>
+            <label>
+              Column 3 URL
+              <input type="text" name="url2" placeholder="https://x.com/home" />
+            </label>
+            <div class="actions">
+              <button id="reset-widths" type="button">Reset Widths</button>
+              <button type="submit">Apply</button>
+            </div>
+          </form>
+        </div>
+      </header>
+
+      <main id="columns">
+        <div class="col" data-index="0">
+          <webview id="wv-0" partition="persist:col1"></webview>
+        </div>
+        <div class="handle" data-index="0"></div>
+        <div class="col" data-index="1">
+          <webview id="wv-1" partition="persist:col2"></webview>
+        </div>
+        <div class="handle" data-index="1"></div>
+        <div class="col" data-index="2">
+          <webview id="wv-2" partition="persist:col3"></webview>
+        </div>
+      </main>
+    </div>
+
+    <script src="dist/renderer.js"></script>
+  </body>
+</html>

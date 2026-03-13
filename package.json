@@ -1,0 +1,18 @@
+{
+  "name": "x-tl-splitter",
+  "version": "0.1.0",
+  "description": "Three-column X timeline viewer",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "pnpm build && electron ."
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.1",
+    "electron": "^32.3.1",
+    "typescript": "^5.7.3"
+  },
+  "dependencies": {
+    "electron-store": "^9.0.0"
+  }
+}
